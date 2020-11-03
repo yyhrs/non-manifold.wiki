@@ -1,17 +1,8 @@
 Welcome to the non-manifold wiki!
 
+You will need to be on Edit Mode, with Vertex or Edge selection to be able to select by Non Manifold. Be sure to deselect anything before otherwise it will add Non Manifold to your selection.
 
+![](https://github.com/yyhrs/non-manifold/blob/main/resources/home.1.jpg)
 
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_1.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_2.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_3.1.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_3.2.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_4.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_5.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_6.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_7.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_8.1.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_8.2.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_9.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_10.PNG)
-![](https://github.com/yyhrs/non-manifold/blob/main/resources/level_11.PNG)
+Some non-manifold can be fixed automatically by Delete Loose or Merge by Distance.
+![](https://github.com/yyhrs/non-manifold/blob/main/resources/home.2.jpg)
